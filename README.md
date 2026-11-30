@@ -37,4 +37,4 @@ SkillHub 详情页概述见 [overview.md](overview.md)。
 
 使用问题可以进微信群。用微信扫描下面的二维码加入。
 
-![微排版交流群二维码](assets/contact-me-qr.png)
+![微排版交流群二维码](https://github.com/21epub/weipaiban-edit-skill/raw/main/assets/contact-me-qr.png)

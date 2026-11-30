@@ -4,10 +4,11 @@ slug: weipaiban-edit
 displayName: 微排版作品编辑
 description: 微排版官方技能，从模板克隆一件作品，或按编辑网址局部修改已有作品。创建时搜索并选择模板；主题与模板一致则保留原文和图片，不一致则改文本、配色，并按图片名称和尺寸用官方 AI 素材替换，不看图。编辑时可改图片、文本、富文本和矩形配色。当用户要从模板创建微排版作品、改已有作品、贴上编辑网址、替换图片或运行 /weipaiban-edit 时使用。
 summary: 从模板克隆微排版作品，或按编辑网址局部修改图片、文本、富文本和配色。
-version: 0.3.1
+version: 0.3.2
 tags: [微排版, 模板创建, 作品编辑, 编辑网址, 富文本, 配色]
 license: Apache-2.0
 homepage: https://github.com/21epub/weipaiban-edit-skill
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/443801/e554847135344610b175d738b6bb40c1.png
 metadata:
   openclaw:
     emoji: '✏️'
