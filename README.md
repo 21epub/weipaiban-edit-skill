@@ -24,3 +24,17 @@ https://weipaiban.cn/editor/作品ID
 3. 把它设到当前环境，例如：`export WEIPAIBAN_API_KEY=sk-...`
 
 密钥只放在环境变量里。不要贴进对话，也不要写进任务文件。
+
+## 开源
+
+源码仓库：[https://github.com/21epub/weipaiban-edit-skill](https://github.com/21epub/weipaiban-edit-skill)
+
+许可证：[Apache License 2.0](LICENSE)。Copyright 2026 21epub。
+
+SkillHub 详情页概述见 [overview.md](overview.md)。
+
+## 交流群
+
+使用问题可以进微信群。用微信扫描下面的二维码加入。
+
+![微排版交流群二维码](assets/contact-me-qr.png)

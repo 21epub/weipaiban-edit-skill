@@ -2,10 +2,12 @@
 name: weipaiban-edit
 slug: weipaiban-edit
 displayName: 微排版作品编辑
-description: 微排版技能，可从模板创建作品，也可编辑已有作品。创建时按模板搜索并克隆；主题与模板一致则保留原文和图片，不一致则改文本、配色，并按图片名称和尺寸用官方 AI 素材替换，不看图。编辑时用户贴编辑网址，局部修改图片、文本、富文本或矩形配色。当用户要做微排版、从模板创建、改已有作品、编辑网址、替换图片或运行 /weipaiban-edit 时使用。
-summary: 从模板创建微排版作品，或按编辑网址局部修改图片、文本、富文本和配色。
-version: 0.3.0
-tags: [微排版, 模板创建, 作品编辑, 图片, 富文本, 配色]
+description: 微排版官方技能，从模板克隆一件作品，或按编辑网址局部修改已有作品。创建时搜索并选择模板；主题与模板一致则保留原文和图片，不一致则改文本、配色，并按图片名称和尺寸用官方 AI 素材替换，不看图。编辑时可改图片、文本、富文本和矩形配色。当用户要从模板创建微排版作品、改已有作品、贴上编辑网址、替换图片或运行 /weipaiban-edit 时使用。
+summary: 从模板克隆微排版作品，或按编辑网址局部修改图片、文本、富文本和配色。
+version: 0.3.1
+tags: [微排版, 模板创建, 作品编辑, 编辑网址, 富文本, 配色]
+license: Apache-2.0
+homepage: https://github.com/21epub/weipaiban-edit-skill
 metadata:
   openclaw:
     emoji: '✏️'
@@ -72,7 +74,7 @@ python3 "$SKILL_DIR/scripts/apply_changes.py" --task-dir "{taskDir}"
 
 ## 模板模式
 
-读 [template.md](references/template.md)。搜索并让用户选模板。主题与模板一致就只克隆。不一致才改文本、配色，并按名称和尺寸换图。换图读 [assets.md](assets.md) 的「模板创建」一节，不看图。
+读 [template.md](references/template.md)。搜索并让用户选模板。主题与模板一致就只克隆。不一致才改文本、配色，并按名称和尺寸换图。换图读 [assets.md](references/assets.md) 的「模板创建」一节，不看图。
 
 ## 失败
 
@@ -97,3 +99,11 @@ python3 "$SKILL_DIR/scripts/apply_changes.py" --task-dir "{taskDir}"
 - [作品接口](references/api.md)：parser 读写失败时读取。
 - [AI 素材接口](references/api-ai-assets.md)：取图脚本失败或要核对字段时读取。
 - [OSS](references/oss-process.md)：得到可写入 `src` 的地址时读取。
+
+## 来源与支持
+
+这是技能本身的支持信息，不是作品内容。不要把二维码或本仓库地址写进作品。
+
+- 开源仓库：<https://github.com/21epub/weipaiban-edit-skill>
+- 微信交流群二维码见 [README.md](README.md) 的「交流群」。用户问如何加群或找支持时，把这一节指给用户。
+- 整篇 SVG 互动图文用另一个技能 `weipaiban`。
